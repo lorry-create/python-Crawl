@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:www.flightaware.com)",
+      "Bash(pip list *)",
+      "Bash(pip show *)",
+      "WebSearch",
+      "WebFetch(domain:flightaware.com)",
+      "WebFetch(domain:github.com)",
+      "Bash(python *)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:8501)",
+      "Bash(pkill -f \"streamlit run\")",
+      "Bash(curl -s http://localhost:8502)",
+      "Bash(sed -n '16,20p' app.py)",
+      "Bash(sed -n '20,28p' agent.py)"
+    ]
+  }
+}
